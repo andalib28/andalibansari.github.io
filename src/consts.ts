@@ -177,6 +177,20 @@ export const SERVICES = [
   },
 ];
 
+export const WRITING = [
+  {
+    title: "Your AI Is Only as Good as Your Data Pipeline: Why Data Engineering Comes First",
+    description:
+      "Most AI failures are data failures in disguise. The data engineering basics that decide whether your AI system survives production.",
+    date: "2 Dec 2026",
+    link: "https://andalibansari.substack.com/p/your-ai-is-only-as-good-as-your-data",
+    tags: ["Data Engineering", "AI in Production", "Data Quality"],
+    isNew: true,
+  },
+];
+
+export const SUBSTACK_URL = "https://andalibansari.substack.com";
+
 export const SELECTED_WORK = [
   {
     domain: "Global gaming platform",
