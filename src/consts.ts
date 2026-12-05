@@ -35,14 +35,14 @@ export const UDEMY = {
   instructorUrl: "https://www.udemy.com/user/andalib-ansari/", // TODO: confirm this is your real instructor URL
   instructorRating: "4.4",
   reviews: "2,095",
-  students: "29,283",
+  students: "29000+",
   courseCount: "2",
   course: {
-    title: "Data Engineering Bootcamp: SQL, ETL, PySpark & AWS (Hands-on)",
-    tagline: "Build ETL pipelines with real-world projects, step by step.",
+    title: "AWS Data Engineering Bootcamp: PySpark, Airflow, Athena & S3",
+    tagline: "Build a production data platform end to end: ETL pipelines, data modeling with star schema &amp; SCD2, EMR and data quality",
     url: "https://www.udemy.com/course/data-engineering-bootcamp-series-1/?couponCode=DEAI2026", // TODO: replace with the real course URL
-    rating: "4.6",
-    ratingsCount: "23 ratings",
+    rating: "4.7",
+    ratingsCount: "38 ratings",
     hours: "10 total hours",
     lectures: "57 lectures",
     level: "All Levels",
@@ -223,36 +223,33 @@ export const EXPERIENCE = [
     date: "JUL 2023 — PRESENT · AUSTRALIA",
     role: "Senior Data Architect, Data & AI Engineering",
     org: "Microgaming Asia",
-    description:
-      "Architected an enterprise AWS data lake and led a production RAG-based BI Assistant. Manages a team of 5 data engineers.",
+    description: "Leading data engineering team and own the data platform end to end. Architected an enterprise AWS data lake that cut infrastructure costs by 60%, built a data quality platform running 1,500+ automated checks a day, and shipped production AI agents (a data analyst agent and a RAG-based BI assistant) that let business users query the warehouse in plain English."
   },
   {
     date: "DEC 2019 — JUN 2023 · SINGAPORE",
     role: "Data Architect, Data & AI Engineering",
     org: "Microgaming Asia",
-    description:
-      "Re-engineered the on-prem Financial Data Warehouse onto Redshift; scaled the Airflow platform and trained 15+ engineers.",
+    description: "Moved the on-premises financial data warehouse to Amazon Redshift and scaled the Airflow platform to [number] pipelines across the business. Cut query costs by 45% through partitioning, query tuning, workload management, and trained 15+ engineers on the platform and its practices."
   },
   {
     date: "AUG 2017 — NOV 2019 · SINGAPORE",
     role: "Data Engineer",
     org: "Grab",
-    description:
-      "Built the centralised Data Warehouse powering C-suite dashboards across ride-hailing, payments, food, and delivery.",
+    description:"Built the centralised data warehouse behind Grab's C-suite dashboards for rides, payments, food and delivery. Created an Airflow DAG-generator framework that let teams ship new pipelines from configuration instead of code."
   },
   {
     date: "JAN 2015 — JUL 2017 · INDIA",
     role: "Data Engineer",
     org: "WebEngage",
     description:
-      "Built the company's Data Warehouse from scratch on Redshift, maintaining 99.9% uptime across ETL, warehouse, and BI layers.",
+      "Built the company's Data Warehouse from scratch on Amazon Redshift, maintaining 99.9% uptime across ETL, warehouse, and BI layers.",
   },
   {
     date: "JAN 2014 — DEC 2014 · INDIA",
     role: "Data Analyst",
     org: "Freestone Infotech",
     description:
-      "Designed ETL pipelines generating credit scoring metrics from raw telco datasets on an EMR/Hadoop/Hive stack.",
+      "Designed ETL pipelines on EMR, Hadoop and Hive that turned raw telecom datasets into credit-scoring metrics.",
   },
 ];
 
